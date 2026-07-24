@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notebook — offline notepad</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Cover spine -->
+  <aside class="spine">
+    <div class="spine-label">
+      <span class="spine-title">NOTEBOOK</span>
+    </div>
+    <button class="new-note-btn" id="newNoteBtn" title="New note" aria-label="New note">+</button>
+
+    <div class="tab-list" id="tabList"><!-- tabs injected here --></div>
+
+    <div class="spine-footer">
+      <input type="search" id="searchInput" placeholder="Search…" aria-label="Search notes">
+    </div>
+  </aside>
+
+  <!-- Page -->
+  <main class="page-wrap">
+    <div class="page" id="page">
+      <div class="page-holes" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="page-content">
+        <input type="text" id="titleInput" class="title-input" placeholder="Untitled note" maxlength="120">
+
+        <textarea id="bodyInput" class="body-input" placeholder="Start writing…" spellcheck="true"></textarea>
+      </div>
+    </div>
+
+    <div class="statusbar">
+      <span id="statusText" class="status-text">All changes saved</span>
+      <span class="status-sep">·</span>
+      <span id="wordCount">0 words</span>
+      <span class="status-sep">·</span>
+      <button id="deleteBtn" class="delete-btn">Delete note</button>
+    </div>
+  </main>
+
+  <div class="empty-state" id="emptyState" hidden>
+    <p>No notes yet.</p>
+    <button id="emptyNewBtn">Write your first note</button>
+  </div>
+
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
